@@ -1,6 +1,6 @@
 # What is this?
 
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 This is the GitHub repo for my book on careers. The book was converted into HTML using [Pandoc](https://pandoc.org/). The HTML is rendered into a HTML Card on [Ghost](https://ghost.org) on my blog, [Skerritt.blog](https://skerritt.blog). 
 
